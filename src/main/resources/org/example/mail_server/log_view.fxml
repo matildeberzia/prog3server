@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.mail_server.controller.LogController">
+   <children>
+      <TableView fx:id="logTableView" layoutX="1.0" layoutY="-1.0" prefHeight="400.0" prefWidth="600.0">
+        <columns>
+          <TableColumn fx:id="timestampColumn" prefWidth="100.0" text="Date Time" />
+          <TableColumn fx:id="typeColumn" prefWidth="120.0" text="Type" />
+          <TableColumn fx:id="messageColumn" prefWidth="400.0" text="Message" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

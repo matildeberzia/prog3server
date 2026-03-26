@@ -1,0 +1,41 @@
+{
+  "address": "rosaparks@gmail.com",
+  "inbox": [
+    {
+      "id": 3,
+      "writerAddress": "lupoAlberto@hotmail.it",
+      "addressee": ["rosaparks@gmail.com"],
+      "title": "Riunione urgente",
+      "description": "Dobbiamo organizzare una riunione per domani.",
+      "dateTime": "2026-03-25T10:30:00",
+      "viewed": false
+    },
+    {
+      "id": 2,
+      "writerAddress": "SabrinaVitaDaStrega@gmail.com",
+      "addressee": ["rosaparks@gmail.com", "lupoAlberto@hotmail.it"],
+      "title": "Cena insieme",
+      "description": "Vi va di cenare insieme stasera?",
+      "dateTime": "2026-03-24T21:15:00",
+      "viewed": true
+    },
+    {
+      "id": 1,
+      "writerAddress": "lupoAlberto@hotmail.it",
+      "addressee": ["rosaparks@gmail.com"],
+      "title": "Documento",
+      "description": "Ti mando il documento richiesto.",
+      "dateTime": "2026-03-23T18:00:00",
+      "viewed": true
+    },
+    {
+      "id": 0,
+      "writerAddress": "SabrinaVitaDaStrega@gmail.com",
+      "addressee": ["rosaparks@gmail.com"],
+      "title": "Saluti",
+      "description": "Ciao! Come stai?",
+      "dateTime": "2026-03-22T09:45:00",
+      "viewed": true
+    }
+  ]
+}

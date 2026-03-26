@@ -1,0 +1,41 @@
+{
+  "address": "SabrinaVitaDaStrega@gmail.com",
+  "inbox": [
+    {
+      "id": 3,
+      "writerAddress": "rosaparks@gmail.com",
+      "addressee": ["SabrinaVitaDaStrega@gmail.com"],
+      "title": "Invito",
+      "description": "Sei invitata alla festa di domani!",
+      "dateTime": "2026-03-25T09:50:00",
+      "viewed": false
+    },
+    {
+      "id": 2,
+      "writerAddress": "lupoAlberto@hotmail.it",
+      "addressee": ["SabrinaVitaDaStrega@gmail.com", "rosaparks@gmail.com"],
+      "title": "Collaborazione",
+      "description": "Possiamo lavorare insieme su questo progetto.",
+      "dateTime": "2026-03-24T19:10:00",
+      "viewed": true
+    },
+    {
+      "id": 1,
+      "writerAddress": "rosaparks@gmail.com",
+      "addressee": ["SabrinaVitaDaStrega@gmail.com"],
+      "title": "Info",
+      "description": "Ti mando alcune informazioni utili.",
+      "dateTime": "2026-03-23T14:20:00",
+      "viewed": true
+    },
+    {
+      "id": 0,
+      "writerAddress": "lupoAlberto@hotmail.it",
+      "addressee": ["SabrinaVitaDaStrega@gmail.com"],
+      "title": "Buongiorno",
+      "description": "Buongiorno! Tutto bene?",
+      "dateTime": "2026-03-22T07:30:00",
+      "viewed": true
+    }
+  ]
+}
